@@ -1,7 +1,7 @@
 # TurlipCpp
 
 TurlipCpp is a beginner-friendly C++ wrapper/library that provides human-readable commands
-to simplify common C++ syntax for learners. It's intentionally small and modular so
+to simplify common C++ syntax for developers. It's intentionally small and modular so
 you can read the code, learn how the sugar maps to standard C++, and extend it.
 
 ## Overview
